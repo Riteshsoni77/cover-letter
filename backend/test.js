@@ -75,3 +75,4 @@ try {
     console.error("ChromaDB Status: FAILED");
     console.error(error.message);
 }
+
